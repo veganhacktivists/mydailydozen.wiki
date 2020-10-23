@@ -1,1 +1,0 @@
-![ERD](https://i.imgur.com/ghYZ7ue.png)
